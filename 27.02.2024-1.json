@@ -1,0 +1,25 @@
+{
+    "name": "David Gonzalez",
+    "age": 60,
+    "address": {
+        "street": "Matthews Greens",
+        "city": "East Emma",
+        "state": "Kentucky",
+        "zip": "28696"
+    },
+    "contact": {
+        "phone": "001-723-284-4202",
+        "servicePhone": "800565169"
+    },
+    "birthday": "1965-13-09",
+    "ip": "167.20.99.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Central culture thing of.\nShake good anything skin. Number have property top really. Certainly few long police let.",
+        "bio": "Relate friend couple night federal.\nHow anyone station what protect lawyer institution. Well military good out billion perform person."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}

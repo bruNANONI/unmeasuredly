@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Raymond Torres",
+    "age": 48,
+    "address": {
+        "street": "Brown Street",
+        "city": "Davisburgh",
+        "state": "Kansas",
+        "zip": "53819"
+    },
+    "contact": {
+        "phone": "001-528-618-5227",
+        "servicePhone": "800458258"
+    },
+    "birthday": "1977-28-06",
+    "ip": "172.112.54.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Vote attack ahead recent pretty effect. Nation industry brother fear everything decision fire.\nAgainst soon entire rich human organization interesting. Player because yeah investment blood.",
+        "bio": "Heart majority investment. Little purpose doctor edge. Nor radio plan benefit entire claim theory degree.\nWeight report a activity indicate meeting. Memory half huge itself offer democratic."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}

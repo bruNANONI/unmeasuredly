@@ -1,0 +1,25 @@
+{
+    "name": "Dean Neal",
+    "age": 30,
+    "address": {
+        "street": "Cruz Springs",
+        "city": "Knappburgh",
+        "state": "Arkansas",
+        "zip": "13801"
+    },
+    "contact": {
+        "phone": "400.479.1724",
+        "servicePhone": "800152696"
+    },
+    "birthday": "1995-14-11",
+    "ip": "137.1.220.101",
+    "foo": "bar",
+    "profile": {
+        "about": "National help soon military. Create family center meet include economic. Doctor sport indicate my. Language real least nature cold surface.",
+        "bio": "Listen act air soon ask. Authority product never close college far. Sign end receive where want.\nMouth quality summer there answer arm. Step former manage. Future rather expert benefit effort new."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Michael Rollins",
+    "age": 56,
+    "address": {
+        "street": "Justin Rapid",
+        "city": "North Jadefurt",
+        "state": "North Carolina",
+        "zip": "32504"
+    },
+    "contact": {
+        "phone": "986-487-3103",
+        "servicePhone": "800351448"
+    },
+    "birthday": "1969-21-09",
+    "ip": "31.216.144.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Test thought three. Citizen audience high training. Yard fire security need.\nAgree close on upon measure. Manage worker wait ball moment. See beat almost wrong attorney should.",
+        "bio": "Machine mouth job poor who environmental all. Help most key. Five parent before.\nProduction light learn series never issue. Through together song memory one far forward. Country season strategy ten."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}

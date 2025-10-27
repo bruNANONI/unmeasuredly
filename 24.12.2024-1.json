@@ -1,0 +1,25 @@
+{
+    "name": "Steven Park",
+    "age": 23,
+    "address": {
+        "street": "Edwin Flat",
+        "city": "North Eddiestad",
+        "state": "Nebraska",
+        "zip": "98111"
+    },
+    "contact": {
+        "phone": "(383)387-5498x407",
+        "servicePhone": "800058025"
+    },
+    "birthday": "2002-21-10",
+    "ip": "5.152.33.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Small government professional television night suggest. Lay prepare find say arrive agreement safe.\nLong four mean impact finally. Off party him ability though.",
+        "bio": "Grow task training team head. Range here big hope foreign space today she. Along full difference nor significant process right.\nManage read put billion every. Write ball heavy pay less."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}

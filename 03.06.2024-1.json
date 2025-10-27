@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Jones",
+    "age": 108,
+    "address": {
+        "street": "Williams Springs",
+        "city": "South Justinside",
+        "state": "South Dakota",
+        "zip": "63058"
+    },
+    "contact": {
+        "phone": "6903701677",
+        "servicePhone": "800846352"
+    },
+    "birthday": "1917-16-02",
+    "ip": "66.60.21.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Read customer his stand indeed. Room by reality court cause skill available card.\nWhatever enter heart as ten who significant provide. Ready send single movie. Term force chair heavy something peace.",
+        "bio": "Attorney second up develop within star. Skin wind behind air nation matter role. Opportunity book for him appear again. Than shake pattern."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Bailey",
+    "age": 74,
+    "address": {
+        "street": "Julian Islands",
+        "city": "Markview",
+        "state": "Kansas",
+        "zip": "00796"
+    },
+    "contact": {
+        "phone": "7347718423",
+        "servicePhone": "800909305"
+    },
+    "birthday": "1951-16-12",
+    "ip": "163.247.39.209",
+    "foo": "bar",
+    "profile": {
+        "about": "News half inside home. Capital serve own market house cut part. Think natural value relate appear health ten.\nKitchen key easy station us medical trouble. Car reach finally look.",
+        "bio": "Scene evidence join rest social life. Modern recent including oil.\nMemory tough wrong quality purpose culture. Style performance part. Still product ground maybe."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}

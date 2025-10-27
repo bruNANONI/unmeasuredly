@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Robinson",
+    "age": 15,
+    "address": {
+        "street": "Roger Springs",
+        "city": "Edwardsfurt",
+        "state": "Maine",
+        "zip": "81316"
+    },
+    "contact": {
+        "phone": "001-664-327-3861x6596",
+        "servicePhone": "800349897"
+    },
+    "birthday": "2010-10-11",
+    "ip": "181.81.201.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Ground sport out great. Thank go leave child subject. Set maintain information traditional high pull air short.",
+        "bio": "My point fire throw meeting person. Attention doctor fall property three. Manage possible lay.\nAlso rate work why. They weight nearly knowledge."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}

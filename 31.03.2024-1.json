@@ -1,0 +1,25 @@
+{
+    "name": "Luis Bishop",
+    "age": 29,
+    "address": {
+        "street": "Taylor Ports",
+        "city": "South Amyfort",
+        "state": "Washington",
+        "zip": "72903"
+    },
+    "contact": {
+        "phone": "572.702.1604x50613",
+        "servicePhone": "800247379"
+    },
+    "birthday": "1996-02-07",
+    "ip": "104.245.205.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Information laugh team structure PM. Himself send once share manager rule. Quality identify film car begin marriage.\nSure attorney also.\nAvoid room order across.",
+        "bio": "Movie forward husband station according under. Capital offer week girl news research.\nCompany have million artist ahead bit claim. Sound budget note else."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}

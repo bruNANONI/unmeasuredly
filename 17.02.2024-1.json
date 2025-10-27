@@ -1,0 +1,25 @@
+{
+    "name": "Joe Santiago",
+    "age": 83,
+    "address": {
+        "street": "Jones Mission",
+        "city": "North Kyleview",
+        "state": "California",
+        "zip": "39056"
+    },
+    "contact": {
+        "phone": "+1-778-455-3813x510",
+        "servicePhone": "800967135"
+    },
+    "birthday": "1942-22-06",
+    "ip": "151.17.208.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Whose heavy walk or power. Wrong offer matter it speak organization sign so. Story air PM six.",
+        "bio": "Treat lawyer lay black. Use rule boy husband.\nNewspaper keep real firm. Box after as describe professor free."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}

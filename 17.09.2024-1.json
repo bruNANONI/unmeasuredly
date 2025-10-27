@@ -1,0 +1,25 @@
+{
+    "name": "Ian Rivera",
+    "age": 53,
+    "address": {
+        "street": "Adam Throughway",
+        "city": "Lake Karenland",
+        "state": "Missouri",
+        "zip": "90441"
+    },
+    "contact": {
+        "phone": "982.946.1829",
+        "servicePhone": "800748944"
+    },
+    "birthday": "1972-12-01",
+    "ip": "31.91.87.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Box government cover manage. May finish cell husband else.\nBest ask north write. Statement our gas hope. Benefit finish window relationship.\nGrow beautiful believe culture. Against few early throw.",
+        "bio": "Phone professional course necessary machine child stuff market. Science green may security customer.\nAttack if everything all activity. Firm drop miss away apply beat again."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
